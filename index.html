@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced AI Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+    h1 {
+      color: #800000; /* Maroon for your favorite color */
+      text-align: center;
+    }
+    input, button, select {
+      padding: 5px;
+      margin: 5px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+    th, td {
+      padding: 10px;
+      text-align: center;
+      border: 1px solid #ccc;
+    }
+    th {
+      background-color: #800000;
+      color: white;
+    }
+    #completedSubjects {
+      margin-top: 10px;
+      padding: 10px;
+      background-color: #e0ffe0;
+      border: 1px solid #00aa00;
+    }
+    #reminderDiv {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Advanced AI Study Planner</h1>
+
+  <!-- Add Subject Section -->
+  <div id="addSubjectDiv">
+    <input type="text" id="subject" placeholder="Subject Name">
+    <input type="number" id="difficulty" placeholder="Difficulty 1-5">
+    <input type="number" id="hours" placeholder="Hours to study">
+    <input type="date" id="examDate">
+    <button onclick="addSubject()">Add Subject</button>
+  </div>
+
+  <!-- Reminder Section -->
+  <div id="reminderDiv">
+    <input type="time" id="reminderTime">
+    <button onclick="setReminder()">Set Daily Reminder</button>
+  </div>
+
+  <!-- Focus Timer -->
+  <div style="margin-top:20px;">
+    <button onclick="startFocus(25)">Start 25-min Focus Mode</button>
+  </div>
+
+  <!-- Subjects Table -->
+  <table>
+    <thead>
+      <tr>
+        <th>Subject</th>
+        <th>Difficulty</th>
+        <th>Hours</th>
+        <th>Exam Date</th>
+        <th>Priority</th>
+        <th>Completed</th>
+        <th>Delete</th>
+      </tr>
+    </thead>
+    <tbody id="plan">
+      <!-- JS will fill subjects here -->
+    </tbody>
+  </table>
+
+  <!-- Completed Subjects Section -->
+  <h2>✅ Completed Subjects</h2>
+  <div id="completedSubjects">
+    No completed exams yet.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
