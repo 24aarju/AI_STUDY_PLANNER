@@ -31,6 +31,3 @@ The main goal of this project is to make studying more organized by helping user
 - CSS3
 - JavaScript
 
-(Add your backend/AI technologies if used)
-
-## 📂 Project Structure
